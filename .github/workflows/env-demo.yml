@@ -3,7 +3,7 @@ name: Environment Variable demo
 on: [push]
 
 env:
-  GREETING: "Hello"
+  GREETING: "Hi"
 
 jobs:
   print-greeting:
